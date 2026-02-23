@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Runtime / derived artifacts
+context/runtime/*.md
+
+# Optional local caches
+*.tmp
